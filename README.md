@@ -1,5 +1,5 @@
 <div id="header" align="center">
-  <img width="100px" src="https://media.giphy.com/media/14wm71RSxaYX60/giphy.gif" />
+  <img width="100px" src="https://media.giphy.com/media/iJsjsm6dhNPiQBvztq/giphy.gif">
   <h3>Hello there!</h3>
 </div>
 
@@ -14,7 +14,7 @@
 
 <div align="center">
   <h4>What I work on</h4>
-  <h6>Design systems · web components · React · Vite · MCP servers</h6>
+  <h6>Design systems · Web Components · React · Vite</h6>
 </div>
 
 <hr />
@@ -62,14 +62,6 @@
   <img alt="Web Components" src="https://img.shields.io/badge/Web%20Components-FF9900?style=for-the-badge&logo=webcomponentsdotorg&logoColor=white" style="border-radius:10%">
   <img alt="Design Systems" src="https://img.shields.io/badge/Design%20Systems-8B5CF6?style=for-the-badge" style="border-radius:10%">
 </div>
-
-<hr />
-
-<div align="center">
-  <h3>PROJECTS</h3>
-  <a href="https://github.com/saturnhati/k-claims">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saturnhati&repo=k-claims" />
-  </a>
 </div>
 
 <hr />
