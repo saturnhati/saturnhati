@@ -51,12 +51,12 @@ government agency ([repo](https://github.com/saturnhati/tore-bot)).
 
 **Browser toys** — **[Casegrid](https://github.com/saturnhati/casegrid)**, an editor and player for
 murder-mystery logic puzzles in vanilla JS with zero dependencies
-([play](https://casegrid.saturnhati.com/)); **[K-Puzzle](https://github.com/saturnhati/k-puzzle)**,
-a jigsaw with SVG-cut K-pop pieces ([play](https://k-puzzle.vercel.app/));
+([demo](https://casegrid.saturnhati.com/)); **[K-Puzzle](https://github.com/saturnhati/k-puzzle)**,
+a jigsaw with SVG-cut K-pop pieces ([demo](https://k-puzzle.vercel.app/));
 **[Pixel Chores](https://github.com/saturnhati/pixel-chores)**, chores that look like a Game Boy
-([play](https://saturnhati.github.io/pixel-chores/));
+([demo](https://saturnhati.github.io/pixel-chores/));
 **[Jumping Frog](https://github.com/saturnhati/JumpingFrog)**, a frog you click
-([play](https://jumping-frog.vercel.app/)); plus **Pixel Editor**, **Hama Editor** and
+([demo](https://jumping-frog.vercel.app/)); plus **Pixel Editor**, **Hama Editor** and
 **TV Tracker** (React and a small NestJS API) still in the lab.
 
 **The archaeology section** — Angular katas and a Pokédex from when I was learning. Public on
