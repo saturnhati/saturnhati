@@ -115,6 +115,9 @@ units on a VPS I administer myself:
 - **TV Tracker** — series, watched episodes and where I left off, on TMDb data. React on one
   side, a small NestJS API and SQLite on the other: the first project where the backend was
   mine too.
+- **Pixel Editor** — pen, eraser, bucket fill, palette, save and load on a grid canvas.
+  Electron for the desktop shell, a PWA manifest for the browser. Still being rebuilt, which is
+  the fun part.
 
 **The archaeology section** — Angular katas, a Pokédex built on PokéAPI, weekly projects from
 when I was learning. I keep them public on purpose: they're the receipts of how I got here,
