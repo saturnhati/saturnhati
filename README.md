@@ -1,7 +1,3 @@
-<div align="center">
-  <img width="100px" src="https://media.giphy.com/media/iJsjsm6dhNPiQBvztq/giphy.gif">
-</div>
-
 # Hi, I'm Satu 👋
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -74,7 +70,7 @@ to do it tomorrow.
 investigative logic puzzles: Sudoku, but with a murder in it. A PWA with vanilla JS and ES
 modules, zero dependencies, no build step, editing and playing modes, undo, offline cache,
 self-hosted fonts. The project where I stopped reaching for a framework and remembered how
-much I like the DOM.
+much I like the DOM. **· [Play it →](https://casegrid.saturnhati.com/)**
 
 **[tore-bot](https://github.com/saturnhati/tore-bot)** — T.O.R.E., The Obscure Refrigerator
 Entity: a personal Telegram bot that tracks the fridge and pantry, remembers when you open
