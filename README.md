@@ -1,4 +1,4 @@
-# Hi, I'm Satu <img src="./assets/saturn.svg" width="65" height="48" alt="Saturno" align="middle">
+# Hi, I'm Satu <img src="./assets/saturn.svg" width="53" height="33" alt="Saturno">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
