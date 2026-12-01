@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">Saturno neon</title>
+  <desc id="dsc">Palla verde neon con anello ellittico viola in prospettiva.</desc>
+
+  <defs>
+    <radialGradient id="ball" cx="34%" cy="30%" r="78%">
+      <stop offset="0%"   stop-color="#D6FFEE"/>
+      <stop offset="22%"  stop-color="#5CFFBC"/>
+      <stop offset="55%"  stop-color="#12E79A"/>
+      <stop offset="82%"  stop-color="#00C07F"/>
+      <stop offset="100%" stop-color="#019A69"/>
+    </radialGradient>
+
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#D9C6FF"/>
+      <stop offset="35%"  stop-color="#A97CFF"/>
+      <stop offset="70%"  stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6D2BE0"/>
+    </linearGradient>
+
+    <clipPath id="frontHalf">
+      <rect x="-260" y="0" width="520" height="260"/>
+    </clipPath>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#glow)">
+    <!-- anello: metà che passa dietro al pianeta -->
+    <g transform="translate(256 256) rotate(-22)">
+      <ellipse rx="190" ry="58" fill="none" stroke="url(#ringGrad)" stroke-width="26" opacity=".55"/>
+    </g>
+
+    <!-- palla -->
+    <circle cx="256" cy="256" r="112" fill="url(#ball)"/>
+
+    <!-- anello: metà davanti -->
+    <g transform="translate(256 256) rotate(-22)">
+      <g clip-path="url(#frontHalf)">
+        <ellipse rx="190" ry="58" fill="none" stroke="url(#ringGrad)" stroke-width="26"/>
+      </g>
+    </g>
+  </g>
+</svg>
