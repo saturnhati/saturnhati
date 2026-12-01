@@ -78,7 +78,8 @@ Notion is the source of truth and the app is just the interface: dashboard by ye
 filters by group, comeback, shop and member, three views, quick edit, a trash bin that actually
 restores things, CSV and JSON backups, fourteen themes, IT/EN, offline use, and a photocard
 template editor that composes Instagram-sized cards and exports them as JPEG. TypeScript, the
-Notion API, one personal password. **· [Try the demo →](https://app.kclaims.saturnhati.com/?demo=1)**
+Notion API: either a static client that keeps the token in your browser, or a self-hosted server
+behind one password. **· [Try the demo →](https://app.kclaims.saturnhati.com/?demo=1) · [Source →](https://github.com/saturnhati/k-claims-app)**
 
 **A small family of Telegram bots.** Most of my life happens in a group chat, so most of my
 automation does too — Node, TypeScript, grammY, long polling, JSON or SQLite, running as systemd
