@@ -112,6 +112,9 @@ units on a VPS I administer myself:
 - **Jumping Frog** — you click the frog. It jumps. A counter goes up. **· [Play it →](https://jumping-frog.vercel.app/)**
 - **Hama Editor** — a pattern editor for Hama beads: templates, a custom palette, and
   image-to-grid conversion. Electron and canvas, still in the lab.
+- **TV Tracker** — series, watched episodes and where I left off, on TMDb data. React on one
+  side, a small NestJS API and SQLite on the other: the first project where the backend was
+  mine too.
 
 **The archaeology section** — Angular katas, a Pokédex built on PokéAPI, weekly projects from
 when I was learning. I keep them public on purpose: they're the receipts of how I got here,
