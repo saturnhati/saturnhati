@@ -31,8 +31,8 @@ small Node services and Telegram bots.
 **Still learning:** testing — I write them, and I want to write fewer and better ones —
 accessibility past the automated checks, and backend beyond "follow the existing NestJS patterns".
 
-**Honestly at the beginning:** databases. Prisma is the edge of what I know; SQL and data
-modelling are next.
+**Honestly at the beginning:** databases. Prisma is the edge of what I know — enough to get by,
+not my craft.
 
 ---
 
@@ -72,6 +72,5 @@ the games I keep coming back to.
 
 ## Where I want to grow 🌱
 
-- **Databases, properly** — SQL, data modelling, and why a query is slow.
 - **An accessibility instinct** built in from the first commit, not bolted on at the end.
 - **A small game** of my own: pixel art, a tight loop, something playable at the end.
