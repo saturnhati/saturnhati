@@ -28,6 +28,8 @@ still learning, and what I build for fun.
    error reporting, empty states, the loading spinner nobody asks for.
 4. **Reading other people's code.** Most of my work lives in codebases I didn't write, so I've
    gotten good at finding the one file that matters.
+5. **Automating my own life.** A bot for the group chat, a bot for the fridge, a bot that watches
+   my server. If I have to do something twice, I start thinking about a cron job.
 
 ---
 
@@ -44,6 +46,8 @@ to do it tomorrow.
 - Vite and build tooling, monorepos, keeping a repo tidy
 - Data-heavy UI: forms, tables, filters, calendars, drag and drop
 - The browser's awkward corners: storage, service workers, PWAs, offline
+- Small Node + TypeScript services and Telegram bots, with the storage and cron that keep them
+  alive
 
 **Getting there — I do it, I'm still learning to do it well**
 
@@ -59,37 +63,55 @@ to do it tomorrow.
 
 - **Databases.** Prisma is the edge of what I know. Queries make sense to me; data modelling,
   indexes and SQL as a language still feel like someone else's house.
-- **DevOps.** I can read a CI pipeline and fix the red line. Building one from nothing, and
-  everything that happens after "it deployed", is still foreign territory.
+- **DevOps.** I run my own VPS: systemd units, deploy scripts, a `journalctl` habit and a bot
+  that pokes the services when I'm not looking. Hobby-scale operations, though — a CI pipeline
+  I can read and fix, one I'd have to design.
 
 ---
 
 ## Things I build for fun 🧩
 
-**[casegrid](https://github.com/saturnhati/casegrid)** — an editor and solver for
-investigative logic puzzles: Sudoku, but with a murder in it. A PWA with vanilla JS and ES
-modules, zero dependencies, no build step, editing and playing modes, undo, offline cache,
-self-hosted fonts. The project where I stopped reaching for a framework and remembered how
-much I like the DOM. **· [Play it →](https://casegrid.saturnhati.com/)**
+**[K-Claims](https://app.kclaims.saturnhati.com/?demo=1)** — the one I care about most. A PWA for
+K-pop claims and photocards: what I claimed, from which group order manager, for which member,
+what I paid (item, EMS, customs, domestic shipping), what I still owe, and where the parcel is.
+Notion is the source of truth and the app is just the interface: dashboard by year and month,
+filters by group, comeback, shop and member, three views, quick edit, a trash bin that actually
+restores things, CSV and JSON backups, fourteen themes, IT/EN, offline use, and a photocard
+template editor that composes Instagram-sized cards and exports them as JPEG. TypeScript, the
+Notion API, one personal password. **· [Try the demo →](https://app.kclaims.saturnhati.com/?demo=1)**
 
-**[tore-bot](https://github.com/saturnhati/tore-bot)** — T.O.R.E., The Obscure Refrigerator
-Entity: a personal Telegram bot that tracks the fridge and pantry, remembers when you open
-something, and suggests recipes before food goes bad. It speaks like a dystopian government
-bureaucracy, which is the only reasonable voice for an inventory system. TypeScript, SQLite,
-an LLM that turns "ho aperto il pesto" into a structured action.
+**A small family of Telegram bots.** Most of my life happens in a group chat, so most of my
+automation does too — Node, TypeScript, grammY, long polling, JSON or SQLite, running as systemd
+units on a VPS I administer myself:
 
-**[pixel-chores](https://github.com/saturnhati/pixel-chores)** — a chores list that looks like a
-Game Boy. Sprites drawn by hand, streaks, a cat that reacts to your consistency, everything
-stored in `localStorage` and nothing sent anywhere. **· [Play it →](https://saturnhati.github.io/pixel-chores/)**
+- **New Drops** — keeps the "new drops" message in the group topic current: a guided five-step
+  flow to add a release, and a clean announcement pinned at dawn and unpinned at midnight.
+- **K-Birthdays** — idol birthdays plus the birthdays of the group's own members, with
+  reminders and pins.
+- **Debt Bot** — who owes what after a group order: the debtor signals a payment, the creditor
+  confirms it, nobody argues.
+- **Second Brain** — notes, links, voice messages and images, with instant full-text search and
+  a daily digest.
+- **VPS Bot** — uptime, load, RAM, disk, service status and logs, plus guided
+  restart/deploy/backup behind a confirmation step. It's how I fix a server from my phone, and
+  why I usually know something is down before anyone else does.
+- **T.O.R.E.** — the fridge and pantry bot, which remembers when you open something, suggests
+  recipes before food goes bad, and speaks like a dystopian government agency, because an
+  inventory system deserves gravitas. **· [repo →](https://github.com/saturnhati/tore-bot)**
 
-**[k-puzzle](https://github.com/saturnhati/k-puzzle)** — a jigsaw puzzle you play with pictures
-of K-pop idols. Pick a size, shuffle, drag the pieces, beat the timer. Vite + TypeScript, with
-an arcade-terminal skin, because a puzzle deserves an attract mode. **· [Play it →](https://k-puzzle.vercel.app/)**
+**Browser toys.**
 
-**[JumpingFrog](https://github.com/saturnhati/JumpingFrog)** — a frog. You click it, it jumps, a
-counter goes up. Click enough times and something happens. Pure HTML, CSS and JS: my "can the
-stylesheet do the work?" experiment, and still the tiniest game I own.
-**· [Play it →](https://jumping-frog.vercel.app/)**
+- **Casegrid** — an editor and player for murder-mystery logic puzzles: rooms, walls, doors,
+  objects, suspects, clues, a play mode, undo. Vanilla JS, zero dependencies, no build step,
+  offline PWA. The project where I stopped reaching for a framework and remembered how much I
+  like the DOM. **· [Play it →](https://casegrid.saturnhati.com/)**
+- **K-Puzzle** — a jigsaw you play with K-pop photos, where the pieces have real interlocking
+  cuts carved out of SVG masks. **· [Play it →](https://k-puzzle.vercel.app/)**
+- **Pixel Chores** — household chores that look like a Game Boy, with streaks and a cat that
+  judges your consistency. **· [Play it →](https://saturnhati.github.io/pixel-chores/)**
+- **Jumping Frog** — you click the frog. It jumps. A counter goes up. **· [Play it →](https://jumping-frog.vercel.app/)**
+- **Hama Editor** — a pattern editor for Hama beads: templates, a custom palette, and
+  image-to-grid conversion. Electron and canvas, still in the lab.
 
 **The archaeology section** — Angular katas, a Pokédex built on PokéAPI, weekly projects from
 when I was learning. I keep them public on purpose: they're the receipts of how I got here,
