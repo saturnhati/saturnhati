@@ -52,10 +52,9 @@ government agency and reads receipt photos straight into the inventory
 
 **Browser toys** — **[Casegrid](https://github.com/saturnhati/casegrid)**, an editor and player for
 murder-mystery logic puzzles in vanilla JS with zero dependencies
-([demo](https://casegrid.saturnhati.com/)); **[K-Puzzle](https://github.com/saturnhati/k-puzzle)**,
-a jigsaw with SVG-cut K-pop pieces ([demo](https://k-puzzle.vercel.app/));
+([demo](https://casegrid.saturnhati.com/));
 **[Pixel Chores](https://github.com/saturnhati/pixel-chores)**, chores that look like a Game Boy
-([demo](https://saturnhati.github.io/pixel-chores/));
+([demo](https://pixel-chores.saturnhati.com/));
 **[Jumping Frog](https://github.com/saturnhati/JumpingFrog)**, a frog you click
 ([demo](https://jumping-frog.vercel.app/)); plus **Pixel Editor**, **Hama Editor** and
 **TV Tracker** (React and a small NestJS API) still in the lab.
