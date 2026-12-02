@@ -43,11 +43,12 @@ tracks K-pop claims, albums and photocards between Notion and my phone. Dashboar
 group order, filters, backups, fourteen themes, offline use, and a photocard template editor that
 exports JPEGs. TypeScript and the Notion API. **· [Try the demo →](https://app.kclaims.saturnhati.com/?demo=1) · [Source →](https://github.com/saturnhati/k-claims-app)**
 
-**Six Telegram bots** — Node, TypeScript and grammY on a VPS I administer: **New Drops** (the
+**Five Telegram bots in production** — Node, TypeScript and grammY on a VPS I administer: **New Drops** (the
 group's drop list, always current), **K-Birthdays** (idol birthdays), **Debt Bot** (who owes what
-after a group order), **Second Brain** (notes with full-text search), **VPS Bot** (uptime, logs,
-restart and deploy from my phone) and **T.O.R.E.**, the fridge bot that sounds like a dystopian
-government agency ([repo](https://github.com/saturnhati/tore-bot)).
+after a group order), **Second Brain** (notes with full-text search) and **VPS Bot** (uptime, logs,
+restart and deploy from my phone). Plus **T.O.R.E.**, the fridge bot that sounds like a dystopian
+government agency and reads receipt photos straight into the inventory
+([repo](https://github.com/saturnhati/tore-bot)).
 
 **Browser toys** — **[Casegrid](https://github.com/saturnhati/casegrid)**, an editor and player for
 murder-mystery logic puzzles in vanilla JS with zero dependencies
